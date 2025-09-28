@@ -1,0 +1,295 @@
+*{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-decoration: none;
+}
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: linear-gradient(to bottom,rgba(84, 10, 84, 0.5),rgb(72, 19, 50,0.5)); /* Dark purple */
+  color: rgba(209, 191, 191, 0.556);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgba(167,134,167,0.9);
+  padding: 1rem 5%;
+  color:#916978;
+}
+
+.navbar .logo {
+  font-weight: 700;
+  font-size: 2.5rem;
+  color: #FCD0D9;
+}
+
+.nav-links  ul {
+  cursor: pointer;
+  font-size: 1.2rem;
+  font-weight: bolder;
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+  color: #482A41;
+}
+
+.nav-links a {
+  cursor: pointer;
+  font-size: 1.2rem;
+  font-weight: bolder;
+  color: #482A41;
+}
+.nav-links ul:hover{
+    color: #FCD0D9;
+}
+.book-btn {
+  background-color:#8E7692;
+  color:#eda7c1;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: large;
+}
+
+.hero {
+background-image: linear-gradient(to bottom,rgba(84, 10, 84, 0.5),rgb(72, 19, 50)),url(BEATRICE/knitt.jpg) ;
+background-size:cover;
+position: relative;
+height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.hero-overlay img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(50%);
+  position: absolute;
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color:#c19fc7;
+}
+
+.hero-content h1 {
+  font-size: 4.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero-content p {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  font-style:italic ;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  
+}
+
+.hero-content button {
+  background-color: rgb(143, 56, 107);
+  color: #FCD0D9;
+  padding: 0.7rem 1.5rem;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  font-size: larger;
+  cursor: pointer;
+}
+
+.about {
+  display: flex;
+  justify-content: space-between;
+  padding: 4rem 10%;
+  background-color: rgba(72, 19, 50, 0.5);
+  color: rgba(105, 73, 132, 0.8);
+}
+
+.about-left h2 {
+  font-size: 2.5rem;
+  color: rgba(252, 183, 65, 1);
+}
+
+.about-right h3 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.about-right p {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.about-right button {
+  background-color: rgba(252, 183, 65, 1);
+  padding: 0.6rem 1.2rem;
+  border: none;
+  font-weight: 600;
+  font-size: large;
+  color: #000;
+  cursor:pointer;
+}
+.about-right button{
+  color: #482A41;
+}
+
+.offers {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 2rem;
+  background-color:rgba(176, 164, 164, 0.479);
+  padding: 3rem 10%;
+}
+.offers button{
+      background-color: rgba(72, 18, 45, 1);
+
+}
+.offers button:hover{
+    transition: 0.3s;
+  color:rgb(143, 56, 107)   
+}
+.card {
+  width: 280px;
+  background-color: rgba(72, 18, 45, 1);
+  border-radius: 5px;
+  overflow: hidden;
+  color: rgb(160, 154, 154);
+}
+.card:hover{
+    transform: scale(1.2);
+    z-index: 2;
+}
+.card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.card-text {
+  padding: 1rem;
+}
+
+.card-text h4 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.1rem;
+}
+
+.card-text a {
+  color: #cc95a9;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.categories {
+  text-align: center;
+  padding: 4rem ;
+  background-color:  rgba(72, 19, 50, 0.5);
+}
+
+.categories h2 {
+  font-size: 1.8rem;
+  margin-bottom: 2rem;
+  color: white;
+}
+.categories img{
+ width:300px;
+height: 300px;
+padding: 0rem;
+border-radius: 20%;
+    }
+.icons {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 1rem;
+  color: rgba(255, 255, 255, 0.85);
+   margin-right: 80px;
+}
+.icons img:hover{
+   transform: scale(1.15);
+    z-index: 2;
+   
+} 
+
+.icons div {
+  max-width: 200px;
+}
+
+.icons h4 {
+  margin-bottom: 1.5rem;
+  color: rgba(252, 183, 65, 1);
+}
+
+.icons p {
+  font-size: 1.2rem;
+}
+/* Footer */
+.footer {
+    background:#482A41;
+    font-weight: bold;
+    color: #FCD0D9;
+    text-align: center;
+    padding: 20px 20px;
+    width: 100%;
+    bottom: 0%;
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+}
+.footer-column {
+      margin: 20px;
+      margin-left: 5%;
+    }
+    .footer-column h3 {
+      font-size: 20px;
+      font-weight: bold;
+      color: rgb(105, 73, 132);
+      margin-bottom: 15px;
+    }
+    .footer-column p, .footer-column a {
+      font-size: 18px;
+      color: #916978;
+      margin: 5px 0;
+      
+    }
+    .footer-column a:hover{
+        color: antiquewhite;
+    }
+    .subscribe {
+      display: flex;
+      justify-content: center;
+      margin: 20px 0;
+    }
+    .subscribe input {
+      padding: 10px;
+      border: none;
+      border-radius: 5px 0 0 5px;
+      width: 200px;
+    }
+    .subscribe button {
+      background: #E2D2C8;
+      color:#8E7692;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 0 5px 5px 0;
+      cursor: pointer;
+    }
+    .social-icons img {
+      width: 40px;
+      height: 40px;
+      margin: 0 5px;
+      gap: 0.5rem;
+      border-radius: 50%;
+    }
+
+

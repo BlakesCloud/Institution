@@ -1,0 +1,200 @@
+/* Base styling */
+*{
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+
+}
+body {
+    font-family: 'Times New Roman', Times, serif;
+    color: #FCD0D9; /* Navy text */
+    height: 100dvh;
+    background-image: linear-gradient(to right,rgba(84, 10, 84, 0.5),rgba(147, 34, 147, 0.4)),url(BEATRICE/knitt.jpg) ;
+    background-size:cover;
+    
+}
+section,header ,.hero{
+    position:relative;
+    text-align: center;
+}
+      
+ 
+.header {
+    position: relative;
+    font-size: large;
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+.logo {
+  font-family: 'Playfair Display', serif;
+  color:#FCD0D9;
+  font-size: 60px;
+  font-weight: bolder;
+  top: 0%;
+}
+   
+.nav-links  {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    margin-top: 5%;
+    font-size: larger;
+}
+.nav-links a {
+    text-decoration: none;
+    color:#d3a0a9;
+    font-weight: 600;
+    transition:color 0.3s;
+}
+.nav-links a:hover {
+    color: rgb(147, 118, 64); 
+}
+
+  .hero{
+      position:relative;
+      width: 100%;
+      margin-top: 3rem;
+      height: 50px;
+      color: #d3a0a9;
+     
+    }
+
+.hero div{
+    position: relative;
+    text-align: center;
+    padding: 0px;
+    color: #d3a0a9;
+    font-size: xx-large;
+}
+.hero p{
+    display: block;
+    font-size: larger;
+    max-width: 400px;
+    font-style: italic;
+}
+.container {
+      display: flex;
+      align-content: center;
+      justify-content: center;
+      width: 900px;
+      background:rgba(84, 10, 84, 0.5);
+      box-shadow: 2px 4px 0 2px  rgba(0, 0, 0, 0.5);
+      border-radius: 10px;
+      margin-left: 20%;
+      margin-top: 20px;
+      margin-bottom: 20px;
+    }
+    .form-section {
+      flex: 1;
+      padding: 40px;
+    }
+    .info-section {
+      flex: 1;
+      color:#d3a0a9;
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    h1 {
+      font-size: 36px;
+      font-weight: bold;
+      color:#d3a0a9;
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 20px;
+      font-weight: bold;
+      color: #d3a0a9 ;
+      margin-bottom: 30px;
+    }
+    .form-group {
+      margin-bottom: 20px;
+    }
+    label {
+      display:flex;
+      font-size: 20px;
+      font-weight: bold;
+      color: #d3a0a9 ;
+      margin-bottom: 5px;
+    }
+input, textarea {
+      background-color: rgb(198, 189, 179);
+      width: 80%;
+      padding: 20px;
+      border: 1px solid #7b4b38;
+      border-radius: 5px;
+      font-size: 20px;
+    }
+    textarea {
+      height: 50px;
+      color: rgb(177, 160, 136);
+    }
+    button {
+      background-color:#3a2e2e;
+      color: #ffffff;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      font-size: 20px;
+      cursor: pointer;
+      width: 80%;
+    }
+    button:hover {
+      background-color: #737070;
+    }
+    .info-item {
+      color:#d3a0a9;
+      font-size: 24px;
+      font-weight: bold;
+      margin-bottom: 20px;
+      display:inline-flex;
+      align-items: center;
+    }
+    .info-item img {
+      margin-right: 40px;
+      max-width: 50px;
+      max-height: 50px;
+      border-radius: 50%;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.8);
+    
+    }
+
+ .footer {
+    background:#482A41;
+    font-weight: bold;
+    color: #FCD0D9;
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+   }
+   .footer-column {
+      margin: 20px 20px;
+      margin-left: 10%;
+    }
+    .footer-column h3 {
+      font-size: 20px;
+      font-weight: bold;
+      color: #8E7692;
+      margin-bottom: 15px;
+    }
+    .footer-column p, .footer-column a {
+      font-size: 18px;
+      color: #916978;
+      margin: 5px 0;
+      text-decoration: none;
+      
+    }
+    .footer-column a:hover{
+        color: antiquewhite;
+    }
+    
+    .social-icons img {
+      width: 40px;
+      height: 40px;
+      margin: 0 5px;
+      border-radius: 50%;
+    }
+
+

@@ -1,0 +1,248 @@
+body{
+color: #FCD0D9;
+ background-image: linear-gradient(to right,rgba(84, 10, 84, 0.5),rgba(147, 34, 147, 0.4));
+ background-size:cover;
+ background-repeat: no-repeat;
+}
+.container{
+    width: 1400px;
+    margin: auto;
+    transition: 0.5s;
+}
+header{
+  font-size: large;
+  display:flex;
+  justify-content:space-evenly;
+}
+
+nav ul {
+background-color: linear-gradient(to bottom,
+        rgba(138, 69, 129),
+        rgba(167, 74, 155));
+  list-style:none;
+  display: flex;
+  justify-content: space-evenly;
+  width: 60%;
+  padding: 15px 15px 15px 15px;
+  border-radius: 50px;
+  gap: 80px;
+  align-items: center;
+  margin-left: 20%;
+
+
+}
+
+nav a {
+  text-decoration: none;
+  color: #3a2e2e;
+  font-weight: 600;
+  display:flex;
+  font-size: 1.2rem;
+ 
+}
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  color: #ba6240;
+}
+
+.logo span {
+  font-style: italic;
+  color: #c19a6b;
+}
+header h1{
+     color: rgba(197, 129, 20);
+}
+header .shopping{
+    position: relative;
+    text-align: right;
+}
+header .shopping img{
+    width: 100px;
+    color: #c19a6b;
+}
+header .shopping span{
+    background:#c54614;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    position: absolute;
+    top: -5px;
+    left: 80%;
+    padding: 3px 10px;
+}
+.list{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: 20px;
+    row-gap: 20px;
+    margin-top: 50px;
+}
+.list .item{
+    text-align: center;
+    background-color:rgba(245, 222, 179, 0.736);
+    padding: 20px;
+    box-shadow: 0 20px 50px #443b33;
+    letter-spacing: 1px;
+    border-radius: 10px;
+}
+
+.list .item:hover{
+    transform: scale(1.1);
+    z-index: 2;
+}
+
+.list .item img{
+    width: 105%;
+    height: 300px;
+    object-fit: cover;
+    aspect-ratio: 16/9;
+    border-radius: 10px;
+}
+.list .item .title{
+    font-weight: 600;
+}
+.list .item .price{
+    margin: 10px;
+}
+.list .item button{
+    background-color:#443b33;
+    color: #ba6240;
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+}
+.card{
+    position: fixed;
+    top:0;
+    left: 100%;
+    width: 500px;
+    background-color: #7b4b38;
+    height: 100vh;
+    transition: 0.5s;
+}
+.active .card{
+    left: calc(100% - 500px);
+}
+.active .container{
+   transform: translateX(-100px);
+}
+.card h1{
+    color: #E8BC0E;
+    font-weight: 50;
+    margin: 0;
+    padding: 0 20px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+}
+.card img{
+    height:80px;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+    padding: 5px;
+}
+.card .checkOut{
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+
+}
+.card .checkOut div{
+    background-color: #E8BC0E;
+    width: 100%;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    cursor: pointer;
+}
+.card .checkOut div:nth-child(2){
+    background-color: #1C1F25;
+    color: rgb(226, 192, 128);
+}
+.listCard li{
+    display: grid;
+    grid-template-columns: 100px repeat(4, 1fr);
+    color: rgb(226, 192, 128);
+    row-gap: 10px;
+}
+.listCard li div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.listCard li img{
+    width: 90%;
+    border: 1px solid #7b4b38;
+}
+.listCard li button{
+    background-color: #3a2e2e;
+    color: rgb(226, 192, 128);
+    border: none;
+}
+.listCard .count{
+    margin: 0 10px;
+}
+.footer {
+    background:#482A41;
+    font-weight: bold;
+    color: #FCD0D9;
+    text-align: center;
+    padding: 20px 20px;
+    width: 100%;
+    bottom: 0%;
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+}
+.footer-column {
+      margin: 20px;
+      margin-left: 5%;
+    }
+    .footer-column h3 {
+      font-size: 20px;
+      font-weight: bold;
+      color: rgb(105, 73, 132);
+      margin-bottom: 15px;
+    }
+    .footer-column p, .footer-column a {
+      font-size: 18px;
+      color: #916978;
+      margin: 5px 0;
+      
+    }
+    .footer-column a:hover{
+        color: antiquewhite;
+    }
+    .subscribe {
+      display: flex;
+      justify-content: center;
+      margin: 20px 0;
+    }
+    .subscribe input {
+      padding: 10px;
+      border: none;
+      border-radius: 5px 0 0 5px;
+      width: 200px;
+    }
+    .subscribe button {
+      background: #E2D2C8;
+      color:#8E7692;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 0 5px 5px 0;
+      cursor: pointer;
+    }
+    .social-icons img {
+      width: 40px;
+      height: 40px;
+      margin: 0 5px;
+      gap: 0.5rem;
+      border-radius: 50%;
+    }
