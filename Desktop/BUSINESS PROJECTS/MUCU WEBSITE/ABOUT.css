@@ -149,6 +149,7 @@ line-height: 2rem;
     position: relative;
     overflow: hidden;
     border-radius: 5px;
+    border: 2px solid #27e9b5;
 }
 
 .team-member:hover{
@@ -163,6 +164,7 @@ line-height: 2rem;
     filter: saturate(0);
     border-radius: 10px;
     padding: 0.5rem;
+  
     
 }
 

@@ -467,11 +467,11 @@ nav button{
     background: #5c2a45;
     color:#07d6c5;
     border-radius: 50%;
-    width: 50px;
+    width: 40px;
     display: flex;
     justify-content: center;
     align-items: center;
-    margin: 15px;
+    margin: 10px;
 }
 
 .card > .row > .description {
@@ -479,8 +479,8 @@ nav button{
     justify-content: center;
     flex-direction: column;
     overflow: hidden;
-    height: 80px;
-    width: 520px;
+    height: 100px;
+    width: 550px;
     opacity: 0;
     transform: translateY(30px);
     transition-delay: .3s;
@@ -532,3 +532,308 @@ input:checked + label .description {
 .card[for="c7"] {
     background-image: url('img/Technician\ icon\ with\ simple\ silhouette\ design….jpg');
 }
+
+
+.description{
+    text-align: center;
+    margin-top: 1rem;
+    margin-bottom:1rem;
+    justify-content: center;
+}
+
+.description p{
+    margin-left: 4rem;
+    margin-bottom: 2px;
+    max-width: 1300px;
+    font-size: larger;
+    justify-content: center;
+    text-align: center;
+    color: #07d6c5;
+}
+
+.description h1{
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.description h5{
+  margin-bottom: 20px;
+  background-color:#5c2a45;
+  padding: 0.6rem 1.2rem;
+  cursor: pointer;
+  font-size: large;
+  box-sizing: border-box;
+  border-radius: 50px; 
+}
+
+
+.slider{
+    width: 1300px;
+    max-width: 100vw;
+    height: 700px;
+    margin: auto;
+    position: relative;
+    overflow: hidden;
+}
+.slider .list{
+    position: absolute;
+    width: max-content;
+    height: 100%;
+    left: 0;
+    top: 0;
+    display: flex;
+    gap: 1.5rem;
+    transition: 1s;
+}
+.slider .list img{
+    width: 1300px;
+    max-width: 80vw;
+    height: 80vh;
+    object-fit: cover;
+    filter: saturate(1);
+    border: 5px solid #27e9b5;
+}
+
+
+.slider .buttons{
+    position: absolute;
+    top: 45%;
+    left: 5%;
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+}
+.slider .buttons button{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #5c2a45;
+    color: #07d6c5;
+    border: none;
+    font-family: monospace;
+    font-weight: bold;
+}
+.slider .dots{
+    position: absolute;
+    bottom: 10px;
+    left: 0;
+    color: #07d6c5;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+.slider .dots li{
+    list-style: none;
+    width: 10px;
+    height: 10px;
+    background-color: #07d6c5;
+    margin: 10px;
+    border-radius: 20px;
+    transition: 0.5s;
+}
+.slider .dots li.active{
+    width: 30px;
+}
+@media screen and (max-width: 768px){
+    .slider{
+        height: 400px;
+    }
+}
+
+
+/************E TEAMS SLIDER TEXT OVERLAY************/
+/* parent card */
+.item {
+  position: relative;       /* critical: absolute overlay will be positioned relative to .item */
+  overflow: hidden;         /* optional: keep overlay inside card */
+  z-index: 0;               /* establishes base stacking context */
+}
+
+/* image */
+.item img {
+  display: block;
+  width: 80vw;
+  height: 60vh;
+  object-fit: cover;
+  transition: transform .35s ease;
+  z-index: 1;
+  position: relative;       /* put image under overlay */
+}
+
+/* overlay (hidden by default) */
+.item .overlay {
+  position: absolute;
+  inset: 0;                /* top:0; right:0; bottom:0; left:0 */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 10px;
+  background: rgba(0,0,0,0.55);
+  color: #fff;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(8px);
+  transition: opacity .25s ease, transform .25s ease, visibility .25s;
+  z-index: 5;              /* ensure overlay sits above the image */
+  pointer-events: none;    /* prevents blocking mouse when hidden */
+  border-radius: 8px;
+}
+
+/* overlay visible on hover of its parent */
+.item:hover .overlay {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+/* optional: slight image zoom on hover */
+.item:hover img {
+  transform: scale(1.03);
+}
+
+
+
+.overlay section{
+    font-size: 1.7rem;
+    justify-content: center;
+    text-align: center;
+}
+
+.overlay h3{
+    margin-bottom: 3px;
+    text-align: center;
+    justify-content: center;
+}
+
+.overlay span{
+   color: #47bcc7; 
+   text-align: center;
+}
+.overlay .link{
+    position: absolute;
+    bottom: 30vh;
+    text-align: center;
+     left: 40%;
+}
+.overlay .link a{
+    text-align: center;
+    text-decoration: none;
+    color: #fff;
+    text-transform: capitalize;
+    display: inline-block;
+    position: relative;
+    padding-bottom: 3px;
+    overflow: hidden;
+}
+
+.overlay .link i{
+   vertical-align: middle; 
+}
+
+.overlay .link a::before{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: -30%;
+    width:80vw;
+    height: 2px;
+    background: #fff;
+    transition: 0.5s ease-in-out;
+}
+
+.overlay .link a:hover::before{
+    left: 0;
+}
+.item:hover.overlay{
+    visibility: visible;
+}
+
+
+.item .linking{
+    animation: linking 0.8s ease-in-out forwards;
+}
+
+@keyframes linking {
+    0%{
+        opacity: 0;
+        bottom: 0px;
+    }
+    100%{
+        opacity: 1;
+        bottom: 20px;
+    }
+}
+
+.item .linking2{
+    animation: linking 0.8s ease-in-out forwards;
+}
+
+@keyframes linking2 {
+    0%{
+        opacity: 1;
+        bottom: 20px;
+    }
+    100%{
+        opacity: 0;
+        bottom: 0px;
+    }
+}
+
+
+.item:hover .txt{
+    animation: header 0.8s ease-in-out forwards;
+}
+
+@keyframes header {
+    0%{
+        opacity: 0;
+        margin-bottom: 20px;
+    }
+
+    100%{
+        opacity: 1;
+        margin-bottom: 0px;
+    }
+}
+
+.item .txt{
+    animation: header2 0.8s ease-in-out forwards;
+}
+
+@keyframes header2 {
+    0%{
+        opacity: 1;
+        margin-bottom: 0px;
+    }
+
+    100%{
+        opacity: 0;
+        margin-bottom: 20px;
+    }
+}
+
+.contact-container{
+    width: 1300px;
+    padding: 3rem;
+     text-align: center;
+    margin-bottom:1rem;
+    margin-left: 10vw;
+    justify-content: center;
+    line-height: 2.5rem;
+    background-color: #5c2a45;
+    border:2px solid #27e9b5;
+}
+
+.contact-container h1{
+    margin-bottom: 1rem;
+}
+
+.contact-container p{
+    font-size: larger;
+}
+

@@ -321,3 +321,54 @@
         margin-bottom: 30px;
     }
 }
+
+.schedule-container{
+    width: 1200px;
+    padding: 3rem;
+     text-align: center;
+    margin-bottom:1rem;
+    margin-left: 10vw;
+    justify-content: center;
+    line-height: 2.5rem;
+    background-color: #5c2a45;
+    border:2px solid #27e9b5;
+}
+
+.schedule-container h1{
+    margin-bottom: 1rem;
+}
+
+.schedule-container p{
+    font-size: larger;
+}
+
+.schedule-container button{
+    display: block;
+    justify-content: center;
+    align-items: center;
+}
+.line-up{
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.programmes{
+    background: #2a4a5c;
+    border: 2px solid #27e9b5;
+    border-radius: 5px;
+    margin: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.lineup-right{
+    margin-left: 2rem;
+    width: 200px;
+    display: block;
+    align-content: center;
+}
